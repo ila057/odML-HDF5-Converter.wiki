@@ -4,7 +4,7 @@ If you are at first time here, please click on "Watch" button above. This projec
 
 ## For Developers
 
-*  ###Setup : 
+*  ###Setup : <br>
 Clone the project, and in the project home, run the following commands to install maven libraries not available in the central repository:<br>
   * mvn install:install-file -Dfile=lib/EEGLoader_2.2.jar -DgroupId=cz.zcu.kiv.eeg -DartifactId=EEGLoader - Dversion=2.2 -Dpackaging=jar 
   * mvn install:install-file -Dfile=lib/nix-linux-x86_64.jar -DgroupId=org.gnode -DartifactId=nix-linux-x86_64 -Dversion=1.0 -Dpackaging=jar 
@@ -24,7 +24,7 @@ Download the jar from here, or create a jar file of the project, and include it 
       <groupId>org.bytedeco</groupId>
       <artifactId>javacpp</artifactId>
       <version>1.1</version>
-    </dependency>
+    </dependency> <br>
     <dependency>
       <groupId>org.jdom</groupId>
       <artifactId>jdom</artifactId>
