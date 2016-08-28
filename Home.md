@@ -20,8 +20,8 @@ Download the jar from here, or create a jar file of the project, and include it 
   * mvn install:install-file -Dfile=lib/nix-linux-x86_64.jar -DgroupId=org.gnode -DartifactId=nix-linux-x86_64 -Dversion=1.0 -Dpackaging=jar 
   * mvn install:install-file -Dfile=lib/odml.jar -DgroupId=odml.core -DartifactId=odml -Dversion=1.0 -Dpackaging=jar
   * Include the following in pom.xml of the new maven project:
-    ``<dependency>``
-      ``<groupId>org.bytedeco</groupId>``
+    ``<dependency>``<br>
+      ``<groupId>org.bytedeco</groupId>``<br>
       ``<artifactId>javacpp</artifactId>``
       ``<version>1.1</version>``
     `</dependency> `
